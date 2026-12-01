@@ -1,20 +1,21 @@
 import React, { useState, useEffect } from 'react';
-import { Navbar } from './components/Navbar.tsx';
-import CustomCursor from './components/CustomCursor.tsx';
-import { HeroSection } from './components/HeroSection.tsx';
-import { CuriousByDefault } from './components/CuriousByDefault.tsx';
-import { ToolsSection } from './components/ToolsSection.tsx';
-import { SelectedWork } from './components/SelectedWork.tsx';
-import { PlaygroundSection } from './components/PlaygroundSection.tsx';
-import { AboutSection } from './components/AboutSection.tsx';
-import { ExperienceSection } from './components/ExperienceSection.tsx';
-import { FooterSection } from './components/FooterSection.tsx';
-import { ResumeModal } from './components/ResumeModal.tsx';
-import { KaragirCaseStudy } from './pages/KaragirCaseStudy.tsx';
-import { CRMCaseStudy } from './pages/CRMCaseStudy.tsx';
-import { CaseStudyView } from './pages/CaseStudyView.tsx';
-import { PresentationCaseStudy } from './pages/PresentationCaseStudy.tsx';
-import { Project } from './types.ts';
+import { Navbar } from './components/Navbar';
+import CustomCursor from './components/CustomCursor';
+import { HeroSection } from './components/HeroSection';
+import { CuriousByDefault } from './components/CuriousByDefault';
+import { ToolsSection } from './components/ToolsSection';
+import { SelectedWork } from './components/SelectedWork';
+import { PlaygroundSection } from './components/PlaygroundSection';
+import { AboutSection } from './components/AboutSection';
+import { ExperienceSection } from './components/ExperienceSection';
+import { FooterSection } from './components/FooterSection';
+import { ResumeModal } from './components/ResumeModal';
+import { KaragirCaseStudy } from './pages/KaragirCaseStudy';
+import { CRMCaseStudy } from './pages/CRMCaseStudy';
+import { CrystaliteCaseStudy } from './pages/CrystaliteCaseStudy';
+import { CaseStudyView } from './pages/CaseStudyView';
+import { PresentationCaseStudy } from './pages/PresentationCaseStudy';
+import { Project } from './types';
 
 export function App() {
   const [currentView, setCurrentView] = useState<'home' | 'case-study'>('home');
@@ -98,6 +99,15 @@ export function App() {
             />
           ) : selectedProject.slug === 'edsuite-crm' ? (
             <CRMCaseStudy
+              project={selectedProject}
+              onBack={() => {
+                setCurrentView('home');
+                handleNavigate('selected-work');
+              }}
+              onSelectProject={(p) => handleOpenProject(p)}
+            />
+          ) : selectedProject.slug === 'crystalite-aac' ? (
+            <CrystaliteCaseStudy
               project={selectedProject}
               onBack={() => {
                 setCurrentView('home');

@@ -187,7 +187,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
     <li>Worked on concepts for professional networking and conference experiences, exploring how people could connect, discover relevant professionals, and engage before and during events.</li>
   </ul>
   <div class="row" style="margin-top: 4px;">
-    <span class="bold"><a href="https://crystaliteaac.com" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">Crystallite AAC Block Pvt. Ltd.</a> · <span class="role-sub">Freelance / Website Project</span></span>
+    <span class="bold"><a href="https://crystaliteaac.com" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">Crystalite AAC Block Pvt. Ltd.</a> · <span class="role-sub">Freelance / Website Project</span></span>
     <span class="date">Aug-Sept 2026</span>
   </div>
   <ul>
@@ -537,7 +537,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                         rel="noopener noreferrer"
                         className="hover:underline hover:text-[#0284C7] inline-flex items-center gap-0.5"
                       >
-                        <span>Crystallite AAC Block Pvt. Ltd.</span>
+                        <span>Crystalite AAC Block Pvt. Ltd.</span>
                         <ExternalLink className="w-3 h-3 text-[#666666] inline-block" />
                       </a> · <span className="font-medium text-[#444444]">Freelance / Website Project</span>
                     </span>

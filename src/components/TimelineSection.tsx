@@ -34,10 +34,10 @@ export const TimelineSection: React.FC = () => {
 
   const events: TimelineEvent[] = [
     {
-      id: 'crystallite-2026',
+      id: 'crystalite-2026',
       year: '2026',
       period: 'Aug – Sept 2026',
-      title: 'Crystallite AAC Block Pvt. Ltd.',
+      title: 'Crystalite AAC Block Pvt. Ltd.',
       role: 'Designer & Developer',
       organization: 'Freelance / Website Project',
       location: 'Pune, India',
@@ -244,7 +244,7 @@ export const TimelineSection: React.FC = () => {
                 <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-3">
                   <div>
                     <h3 className="text-lg sm:text-xl font-black tracking-tight text-[#111111] dark:text-[#F5F4EF]">
-                      {evt.title.includes('Crystallite') ? (
+                      {evt.title.includes('Crystalite') ? (
                         <a
                           href="https://crystaliteaac.com"
                           target="_blank"

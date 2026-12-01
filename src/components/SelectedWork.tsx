@@ -71,8 +71,16 @@ const ProjectCardTile: React.FC<ProjectCardItemProps> = ({ project, onOpenProjec
   };
 
   // Distinct project hover styling preserving visual identity
-  // Karagir: Burgundy (#641722), CRM: Blue (#0284C7), Exam Portal: Teal (#01ABA7)
+  // Crystalite AAC: Emerald (#047857), Karagir: Burgundy (#641722), CRM: Blue (#0284C7), Exam Portal: Teal (#01ABA7)
   const projectTheme = {
+    'crystalite-aac': {
+      cardHover: 'hover:border-[#047857]/70 dark:hover:border-[#10B981]/60 hover:shadow-[0_12px_32px_rgba(4,120,87,0.18)] hover:bg-white/95 dark:hover:bg-[#1C1C1C]/95',
+      titleHover: 'group-hover:text-[#047857] dark:group-hover:text-[#34D399]',
+      arrowHover: 'group-hover:bg-[#047857] dark:group-hover:bg-[#059669] group-hover:text-white',
+      numberHover: 'group-hover:text-[#047857] dark:group-hover:text-[#34D399]',
+      numberBadgeHover: 'group-hover:bg-[#047857] dark:group-hover:bg-[#059669] group-hover:text-white',
+      tagBorderHover: 'group-hover:border-[#047857]/40 dark:group-hover:border-[#34D399]/40',
+    },
     karagir: {
       cardHover: 'hover:border-[#641722] dark:hover:border-[#641722] hover:shadow-[0_12px_32px_rgba(100,23,34,0.18)] hover:bg-white/95 dark:hover:bg-[#1C1C1C]/95',
       titleHover: 'group-hover:text-[#641722] dark:group-hover:text-[#9A2838]',
@@ -236,8 +244,20 @@ const ProjectCardTile: React.FC<ProjectCardItemProps> = ({ project, onOpenProjec
           ))}
         </div>
 
-        {/* Reading Time Badge */}
-        {project.readTime && (
+        {/* Live Website Link Badge or Reading Time Badge */}
+        {project.liveLink ? (
+          <a
+            href={project.liveLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={(e) => e.stopPropagation()}
+            className="inline-flex items-center gap-1.5 px-2.5 py-0.5 text-[10.5px] font-bold rounded-full bg-red-600/10 dark:bg-red-500/15 text-[#DC2626] dark:text-[#EF4444] border border-red-600/25 dark:border-red-500/35 hover:bg-[#DC2626] hover:text-white dark:hover:bg-[#EF4444] dark:hover:text-white shadow-2xs transition-colors shrink-0"
+            title={`Visit live website: ${project.liveLink}`}
+          >
+            <span className="w-1.5 h-1.5 rounded-full bg-current shrink-0" />
+            <span>Live Website</span>
+          </a>
+        ) : project.readTime ? (
           <div
             className={`inline-flex items-center gap-1 px-2 py-0.5 text-[10.5px] font-semibold rounded-full bg-[#FAF9F5] dark:bg-[#1C1C1C] text-[#111111] dark:text-[#F5F4EF] border border-black/[0.08] dark:border-white/[0.12] shadow-2xs transition-colors shrink-0 ${projectTheme.tagBorderHover}`}
             title={`Estimated reading depth: ${project.readTime}`}
@@ -245,7 +265,7 @@ const ProjectCardTile: React.FC<ProjectCardItemProps> = ({ project, onOpenProjec
             <Clock className="w-2.5 h-2.5 text-[#F4D000] shrink-0" />
             <span>{project.readTime}</span>
           </div>
-        )}
+        ) : null}
       </div>
     </article>
   );
@@ -256,8 +276,8 @@ interface MoreProjectCardProps {
   onOpenProject: (project: Project) => void;
 }
 
-// Hover themes for the three More Projects:
-// Sustainability UX: #B7E71C, Service Design: #DC95FF, Special Needs: #3DBCF9
+// Hover themes for More Projects:
+// Karagir: #641722, Sustainability UX: #B7E71C, Service Design: #DC95FF, Special Needs: #3DBCF9
 const moreProjectThemes: Record<
   string,
   {
@@ -268,6 +288,14 @@ const moreProjectThemes: Record<
     tagBorderHover: string;
   }
 > = {
+  karagir: {
+    cardHover:
+      'hover:border-[#641722] dark:hover:border-[#9A2838] hover:shadow-[0_12px_32px_rgba(100,23,34,0.20)]',
+    numberHover: 'group-hover:text-[#641722] dark:group-hover:text-[#E06B7D]',
+    titleHover: 'group-hover:text-[#641722] dark:group-hover:text-[#E06B7D]',
+    arrowHover: 'group-hover:bg-[#641722] group-hover:text-white',
+    tagBorderHover: 'group-hover:border-[#641722]/50 dark:group-hover:border-[#E06B7D]/50',
+  },
   'sustainability-ux': {
     cardHover:
       'hover:border-[#B7E71C] hover:shadow-[0_12px_32px_rgba(183,231,28,0.22)]',
@@ -367,14 +395,14 @@ const MoreProjectCard: React.FC<MoreProjectCardProps> = ({ project, onOpenProjec
 };
 
 export const SelectedWork: React.FC<SelectedWorkProps> = ({ onOpenProject }) => {
-  // Primary 3 Selected Work projects with CRM 1st
+  // Primary 3 Selected Work projects: CRM 1st, Crystalite AAC 2nd (live website), Exam Portal 3rd
   const mainProjects: Project[] = [
     {
       ...(projectsData.find((p) => p.slug === 'edsuite-crm') || projectsData[0]),
       number: '01',
     },
     {
-      ...(projectsData.find((p) => p.slug === 'karagir') || projectsData[1]),
+      ...(projectsData.find((p) => p.slug === 'crystalite-aac') || projectsData[1]),
       number: '02',
     },
     {
@@ -383,8 +411,9 @@ export const SelectedWork: React.FC<SelectedWorkProps> = ({ onOpenProject }) => 
     },
   ];
 
-  // Sequence requested: 04 Sustainable UX, 05 Service Design, 06 Special Needs
+  // Secondary Projects: 04 Karagir, 05 Sustainable UX, 06 Service Design, 07 Special Needs
   const moreProjects: Project[] = [
+    projectsData.find((p) => p.slug === 'karagir'),
     projectsData.find((p) => p.slug === 'sustainability-ux'),
     projectsData.find((p) => p.slug === 'service-design'),
     projectsData.find((p) => p.slug === 'special-needs'),
@@ -426,7 +455,7 @@ export const SelectedWork: React.FC<SelectedWorkProps> = ({ onOpenProject }) => 
         ))}
       </div>
 
-      {/* More Projects Entry: 04 Sustainable UX, 05 Service Design, 06 Special Needs */}
+      {/* More Projects Entry: 04 Karagir, 05 Sustainable UX, 06 Service Design, 07 Special Needs */}
       <div className="mt-8 pt-6 border-t border-black/[0.06] dark:border-white/[0.08]">
         <div className="flex items-center gap-2 mb-3.5">
           <span className="text-xs font-mono uppercase tracking-wider text-[#8E8D88]">
@@ -435,8 +464,8 @@ export const SelectedWork: React.FC<SelectedWorkProps> = ({ onOpenProject }) => 
           <span className="w-1.5 h-1.5 rounded-full bg-[#F4D000]" />
         </div>
 
-        {/* 3 Responsive Tiles in consistent style with custom hover highlights */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        {/* Responsive Tiles in consistent style with custom hover highlights */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {moreProjects.map((project) => (
             <MoreProjectCard
               key={project.id}

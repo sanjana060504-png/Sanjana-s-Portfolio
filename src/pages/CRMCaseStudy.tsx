@@ -146,7 +146,7 @@ export const CRMCaseStudy: React.FC<CRMCaseStudyProps> = ({
   };
 
   const prevProject = projectsData.find((p) => p.slug === 'exam-portal') || projectsData[2];
-  const nextProject = projectsData.find((p) => p.slug === 'karagir') || projectsData[1];
+  const nextProject = projectsData.find((p) => p.slug === 'crystalite-aac') || projectsData[1];
 
   return (
     <div className="min-h-screen bg-[#F7F6F0] dark:bg-[#101010] text-[#111111] dark:text-[#F5F4EF] selection:bg-[#0284C7] selection:text-white transition-colors duration-200 relative">
@@ -974,7 +974,7 @@ export const CRMCaseStudy: React.FC<CRMCaseStudyProps> = ({
                   <div className="space-y-1.5 pt-1 text-xs text-[#605E59] dark:text-[#B0AEA8]">
                     <p className="flex items-start gap-2">
                       <span className="text-amber-600 font-bold">•</span>
-                      <span>Filters and actions took up more space and were less organized.</span>
+                      <span>Heavy borders and plain text made reading long tables tiring.</span>
                     </p>
                     <p className="flex items-start gap-2">
                       <span className="text-amber-600 font-bold">•</span>
@@ -1000,7 +1000,7 @@ export const CRMCaseStudy: React.FC<CRMCaseStudyProps> = ({
                   <div className="space-y-1.5 pt-1 text-xs text-[#605E59] dark:text-[#B0AEA8]">
                     <p className="flex items-start gap-2">
                       <span className="text-[#0284C7] font-bold">✓</span>
-                      <span>Grouped filters beside the search bar, replaced action buttons with icons, and made page numbers easier to spot.</span>
+                      <span>Added clear color-coded status badges for instant scanning.</span>
                     </p>
                     <p className="flex items-start gap-2">
                       <span className="text-[#0284C7] font-bold">✓</span>

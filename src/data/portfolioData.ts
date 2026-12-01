@@ -215,7 +215,7 @@ export const projectsData: Project[] = [
     team: "Student Initiative",
     tools: ["Figma", "UI Design", "Design System"],
     prevProjectSlug: "special-needs",
-    nextProjectSlug: "karagir",
+    nextProjectSlug: "crystalite-aac",
     context: {
       title: "What is this CRM?",
       subtitle: "Helping teams keep track of leads without getting confused",
@@ -279,9 +279,70 @@ export const projectsData: Project[] = [
     }
   },
   {
+    id: "project-crystalite-aac",
+    slug: "crystalite-aac",
+    number: "02",
+    title: "Crystalite AAC",
+    shortDescription: "Designed and developed a responsive business website for Crystalite AAC, taking the project from UI/UX design through implementation and live deployment.",
+    fullDescription: "A live business website designed and developed for Crystalite AAC Block Private Limited, a Grade 1 AAC block manufacturer in Maharashtra. Taken end-to-end from UI/UX design through responsive website implementation and live deployment.",
+    category: "Business Website / Web Design",
+    year: "2026",
+    tags: ["Website Design", "Web Development"],
+    thumbnail: "/crystalite/hero-img.png",
+    heroImage: "/crystalite/hero-img.png",
+    role: "UI/UX Designer & Website Developer",
+    duration: "Aug – Sept 2026",
+    team: "Solo Design & Development",
+    tools: ["WordPress", "ChatGPT", "GitHub"],
+    liveLink: "https://crystaliteaac.com/",
+    accentColor: "#047857",
+    prevProjectSlug: "edsuite-crm",
+    nextProjectSlug: "exam-portal",
+    context: {
+      title: "Project Overview",
+      subtitle: "Website Design & Development",
+      content: "Crystalite AAC Block Private Limited manufactures Grade 1 ISI-marked Autoclaved Aerated Concrete (AAC) blocks in Maharashtra, India. The project involved taking their business website from UI/UX design through development and live deployment at crystaliteaac.com.",
+      keyPoints: [
+        "Clear digital brand presence tailored for builders, architects, and construction inquiries.",
+        "Structured product showcase presenting 4\", 5\", 6\", 8\", and 9\" AAC block options.",
+        "Responsive layout designed and built for desktop and mobile viewing."
+      ]
+    },
+    research: {
+      title: "Scope & Role",
+      subtitle: "UI/UX Designer & Website Developer",
+      content: "Handled both the visual interface design and website implementation, structuring the pages so visitors can understand Crystalite's AAC blocks, manufacturing standards, applications, and contact channels clearly."
+    },
+    exploration: {
+      title: "Site Architecture",
+      subtitle: "Core pages on the live website",
+      content: "Organized the live website around four primary pages — Home, About Us, About AAC, and Contact Us — with product-focused navigation and inquiry touchpoints."
+    },
+    process: {
+      title: "From Design to Live Deployment",
+      subtitle: "End-to-end delivery",
+      content: "Designed the page hierarchy, visual sections, and responsive layouts, then built and deployed the completed business website live at crystaliteaac.com."
+    },
+    solution: {
+      title: "Live Business Website",
+      subtitle: "crystaliteaac.com",
+      content: "The launched website presents Crystalite AAC's core block specifications, German precision manufacturing highlights, construction applications across residential, commercial, and industrial sectors, regional supply coverage, FAQs, and project inquiry options."
+    },
+    outcome: {
+      title: "Live Status",
+      subtitle: "Shipped & accessible online",
+      content: "The website is live and publicly accessible at https://crystaliteaac.com/."
+    },
+    reflection: {
+      title: "Delivery Note",
+      subtitle: "Taking a client website from concept to production",
+      content: "Working end-to-end across UI/UX design and website development allowed design decisions around layout, product hierarchy, and responsiveness to carry directly into the live shipped site."
+    }
+  },
+  {
     id: "project-karagir",
     slug: "karagir",
-    number: "02",
+    number: "04",
     title: "KARAGIR",
     readTime: "8 min read",
     shortDescription: "A mobile-first cultural ecosystem connecting Maharashtra's tribal artisans, customers, NGOs and cultural organisations through craft, community and storytelling.",
@@ -296,8 +357,8 @@ export const projectsData: Project[] = [
     duration: "Academic Project",
     team: "Solo UX Research & Product Design",
     tools: ["Figma", "Field Research", "Cultural Mapping", "Kala AI Architecture"],
-    prevProjectSlug: "edsuite-crm",
-    nextProjectSlug: "exam-portal",
+    prevProjectSlug: "exam-portal",
+    nextProjectSlug: "sustainability-ux",
     context: {
       title: "The Tension & Context",
       subtitle: "The craft exists. The audience does too. The connection doesn't.",
@@ -391,8 +452,8 @@ export const projectsData: Project[] = [
     duration: "Product Cycle",
     team: "Cross-functional Team",
     tools: ["Google Stitch", "Figma", "Developer Handoff", "Testing & QA"],
-    prevProjectSlug: "karagir",
-    nextProjectSlug: "sustainability-ux",
+    prevProjectSlug: "crystalite-aac",
+    nextProjectSlug: "karagir",
     context: {
       title: "Context & User Roles",
       subtitle: "Designing for three distinct groups in high-stakes testing",
@@ -458,7 +519,7 @@ export const projectsData: Project[] = [
   {
     id: "project-sustainability-ux",
     slug: "sustainability-ux",
-    number: "04",
+    number: "05",
     title: "Sustainable UX",
     readTime: "8 min read",
     shortDescription: "Designing digital behavioral nudges and circular economy loops that inspire mindful consumer habits.",
@@ -474,7 +535,7 @@ export const projectsData: Project[] = [
     duration: "Research & Prototyping",
     team: "UX & Sustainability Research",
     tools: ["Behavioral Nudges", "Lifecycle Analysis", "Figma", "System Dynamics"],
-    prevProjectSlug: "exam-portal",
+    prevProjectSlug: "karagir",
     nextProjectSlug: "service-design",
     context: {
       title: "Context & Ecological Imperative",
@@ -521,7 +582,7 @@ export const projectsData: Project[] = [
   {
     id: "project-service-design",
     slug: "service-design",
-    number: "05",
+    number: "06",
     title: "Service Design",
     readTime: "7 min read",
     shortDescription: "Designing experiences and service blueprints for informal social gatherings — making hosting easier, smarter, and more engaging.",
@@ -584,7 +645,7 @@ export const projectsData: Project[] = [
   {
     id: "project-special-needs",
     slug: "special-needs",
-    number: "06",
+    number: "07",
     title: "Special Needs",
     readTime: "6 min read",
     shortDescription: "Sensory-conscious interfaces and assistive interaction paradigms designed for neurodiverse individuals.",
@@ -592,195 +653,6 @@ export const projectsData: Project[] = [
     category: "Healthcare",
     year: "2025",
     tags: ["Inclusive Design", "Healthcare", "Sensory Ergonomics", "Assistive Tech"],
-    thumbnail: "/thumbnails/dance.jpg",
-    heroImage: "/thumbnails/dance.jpg",
-    pdfUrl: "/pdfs/special-needs.pdf",
-    accentColor: "#3DBCF9",
-    role: "Lead Inclusive Product Designer",
-    duration: "Field Immersion & Prototyping",
-    team: "Accessibility & Inclusive UX",
-    tools: ["WCAG Standards", "Sensory Ergonomics", "Figma", "Adaptive Interfaces"],
-    prevProjectSlug: "service-design",
-    nextProjectSlug: "edsuite-crm",
-    context: {
-      title: "Context & Accessibility Focus",
-      subtitle: "Digital spaces that welcome neurodiverse learners",
-      content: "Traditional digital platforms overload neurodiverse individuals with loud sensory triggers, ambiguous visual hierarchies, and rigid interaction modalities.",
-      keyPoints: [
-        "Sensory Sensitivity: High visual clutter and abrupt sounds trigger cognitive overload.",
-        "Motor & Cognitive Diversity: Interfaces requiring complex micro-gestures create unnecessary barriers.",
-        "Adaptive Agency: Giving users and caretakers flexible control over sensory pacing and feedback."
-      ]
-    },
-    research: {
-      title: "Sensory Ergonomics & Field Immersion",
-      subtitle: "Observing real interaction friction points",
-      content: "Engaged with educators, occupational therapists, and neurodiverse children to identify sensory comfort zones and high-anxiety interface triggers."
-    },
-    exploration: {
-      title: "Calm UI & Multi-Sensory Modalities",
-      subtitle: "Prototyping gentle, predictable interactions",
-      content: "Designed calm, high-contrast, distraction-free visual layouts with customizable sensory profiles, clear reassurance cues, and tangible feedback."
-    },
-    process: {
-      title: "Co-Design & Usability Iteration",
-      subtitle: "Refining with educators and students",
-      content: "Conducted collaborative sessions to validate touch target scales, palette calming effects, and icon comprehension."
-    },
-    solution: {
-      title: "Inclusive Interaction Design",
-      subtitle: "Empowering every learner with dignity",
-      content: "Created a comprehensive presentation deck capturing the inclusive design methodology, sensory audit, screen designs, and assistive interaction guidelines."
-    },
-    outcome: {
-      title: "Complete Presentation Deck",
-      subtitle: "Full design documentation and research",
-      content: "Browse the full presentation deck below detailing the inclusive research, sensory testing, design tokens, and final assistive interfaces."
-    },
-    reflection: {
-      title: "Reflection",
-      subtitle: "Designing for edge cases elevates everyone",
-      content: "When we design for the extremes of human ability and sensory perception, the resulting solutions are not only accessible—they are universally clearer, calmer, and more humane for all people.",
-      quote: "Designing for inclusion doesn’t limit creativity; it reveals the deepest essence of empathy in product design."
-    }
-  },
-  {
-    id: "project-sustainability-ux",
-    slug: "sustainability-ux",
-    number: "04",
-    title: "Sustainable UX",
-    readTime: "8 min read",
-    shortDescription: "Designing digital behavioral nudges and circular economy loops that inspire mindful consumer habits.",
-    fullDescription: "Exploration into how digital product design, cognitive framing, and behavioral nudges can motivate sustainable consumer practices and circular product lifecycle loops.",
-    category: "Sustainable UX × Behavioral Design",
-    year: "2025",
-    tags: ["Circular Economy", "Behavioral Nudges", "Impact Metrics", "Sustainable Systems"],
-    thumbnail: "/slides/sustainable-ux/slide-001.png",
-    heroImage: "/slides/sustainable-ux/slide-001.png",
-    pdfUrl: "/pdfs/sustainable-ux.pdf",
-    accentColor: "#D3FA53",
-    role: "Product & Behavioral Designer",
-    duration: "Research & Prototyping",
-    team: "UX & Sustainability Research",
-    tools: ["Behavioral Nudges", "Lifecycle Analysis", "Figma", "System Dynamics"],
-    prevProjectSlug: "exam-portal",
-    nextProjectSlug: "service-design",
-    context: {
-      title: "Context & Ecological Imperative",
-      subtitle: "Bridging the attitude-behavior gap in sustainability",
-      content: "While many users express a strong desire to live sustainably, cognitive biases, convenience defaults, and opaque supply chains prevent consistent eco-conscious choices.",
-      keyPoints: [
-        "The Intention-Action Gap: Overcoming friction between environmental values and daily convenience.",
-        "Invisible Impact: Making the hidden environmental cost of decisions tangible and understandable.",
-        "Positive Reinforcement: Rewarding small regenerative choices without guilt or cognitive exhaustion."
-      ]
-    },
-    research: {
-      title: "Behavioral Economics & User Habits",
-      subtitle: "Understanding consumer decision triggers",
-      content: "Analyzed behavioral levers, default biases, and social proof mechanics to determine how micro-interactions can steer sustainable outcomes."
-    },
-    exploration: {
-      title: "Designing Mindful Defaults",
-      subtitle: "Prototyping circular loops and transparent impact feedback",
-      content: "Designed interfaces that frame sustainable alternatives as the effortless, rewarding choice while providing instant visual impact feedback."
-    },
-    process: {
-      title: "Testing Nudge Architectures",
-      subtitle: "Validating user engagement and clarity",
-      content: "Tested diverse framing mechanisms (carbon savings, longevity comparisons, social benchmarks) to discover the most empowering and non-preachy UX tone."
-    },
-    solution: {
-      title: "The Sustainable Product Strategy",
-      subtitle: "Actionable frameworks for regenerative design",
-      content: "Synthesized the insights into a complete presentation deck featuring behavioral models, UI patterns, and circular product strategies."
-    },
-    outcome: {
-      title: "Presentation & Strategic Framework",
-      subtitle: "Complete sustainability UX deck",
-      content: "Explore the complete multi-slide deck below outlining the research, behavioral models, circular loops, and UI experiments."
-    },
-    reflection: {
-      title: "Reflection",
-      subtitle: "Design as a regenerative tool",
-      content: "Sustainability in design is not about restriction; it is about designing interactions that make care, stewardship, and circularity feel intuitive and delightful.",
-      quote: "When sustainable actions become the most delightful choice, planetary care turns into everyday habit."
-    }
-  },
-  {
-    id: "project-service-design",
-    slug: "service-design",
-    number: "05",
-    title: "Service Design",
-    readTime: "7 min read",
-    shortDescription: "Designing experiences and service blueprints for informal social gatherings — making hosting easier, smarter, and more engaging.",
-    fullDescription: "A comprehensive service design study examining informal social gatherings. By mapping user personas, applying the Parasuraman Service Gap Model, and building a full Service Blueprint, HostMate was designed to reduce host mental load, bridge coordination gaps, and integrate AI with on-ground associates.",
-    category: "Service Design × Systems UX",
-    year: "2025",
-    tags: ["Service Blueprint", "Parasuraman Gap Model", "HostMate System", "Informal Gatherings"],
-    thumbnail: "/slides/service-design/slide-001.png",
-    heroImage: "/slides/service-design/slide-001.png",
-    pdfUrl: "/pdfs/service-design.pdf",
-    accentColor: "#C8B6FF",
-    role: "Lead Service & Systems Designer",
-    duration: "Academic Project",
-    team: "Service Design & Systems",
-    tools: ["Service Blueprinting", "Figma", "Parasuraman Gap Model", "User Journey Mapping"],
-    prevProjectSlug: "sustainability-ux",
-    nextProjectSlug: "special-needs",
-    context: {
-      title: "Context & Research",
-      subtitle: "Informal social gatherings: scale, friction, and unstructured support",
-      content: "Informal social gatherings (10–50 people in home or community spaces) are where people build personal connections. However, hosts manage everything alone, creating high cognitive load and coordination pressure.",
-      keyPoints: [
-        "Referral Chain Problem: Word-of-mouth recommendations are unstructured with no price transparency or accountability.",
-        "Market Mapping & Service Gaps: Existing platforms serve large-scale formal events, missing the informal 10-50 person format.",
-        "Coordination Strain: Critical setup and arrival moments define gathering quality but overwhelm the host."
-      ]
-    },
-    research: {
-      title: "Service Gaps & User Persona",
-      subtitle: "Applying the Parasuraman Gap Model to host frustrations",
-      content: "Identified 4 critical service gaps (Knowledge, Standards, Delivery, Communication) and mapped host persona Aarohi to understand the emotional strain behind event coordination."
-    },
-    exploration: {
-      title: "Ideation & 4 Core Opportunities",
-      subtitle: "Designing intervention points across the hosting journey",
-      content: "Framed 4 core opportunities: early vision support, single coordination layer, auto-generated brief, and a guaranteed 30-minute setup window so hosts can enjoy their own event."
-    },
-    process: {
-      title: "Service Blueprint & HostMate Architecture",
-      subtitle: "Translating journey maps into frontstage and backstage systems",
-      content: "Developed a full Service Blueprint mapping customer actions, frontstage triggers, backstage algorithms, and physical touchpoints across ideation, setup, event flow, and post-gathering reflection."
-    },
-    solution: {
-      title: "How It Works: HostMate Solution",
-      subtitle: "AI-assisted planning and on-ground associate support",
-      content: "HostMate provides AI-generated moodboards and checklists, matches verified task associates (decor, food, photos), and deploys on-ground support so the host remains a participant."
-    },
-    outcome: {
-      title: "Impact & Reflection",
-      subtitle: "Redistributing host responsibilities",
-      content: "The HostMate service design framework proves that by combining smart AI coordination with trained on-ground associates, informal gatherings can be effortless, joyful, and memorable."
-    },
-    reflection: {
-      title: "Reflection",
-      subtitle: "Designing the invisible fabric of services",
-      content: "Service design reminds us that interface screens are only the tip of the iceberg; the real magic happens when backstage processes work in harmonious sync with human needs.",
-      quote: "Great services feel effortlessly simple because immense care was put into backstage harmony."
-    }
-  },
-  {
-    id: "project-special-needs",
-    slug: "special-needs",
-    number: "06",
-    title: "Special Needs",
-    readTime: "6 min read",
-    shortDescription: "Sensory-conscious interfaces and assistive interaction paradigms designed for neurodiverse individuals.",
-    fullDescription: "A human-centered design initiative focusing on accessibility, reduced cognitive load, sensory balance, and adaptive interaction paradigms for children and individuals with special needs.",
-    category: "Assistive Tech × Inclusive Design",
-    year: "2025",
-    tags: ["Inclusive Design", "Neurodiversity UX", "Sensory Ergonomics", "Assistive Tech"],
     thumbnail: "/thumbnails/dance.jpg",
     heroImage: "/thumbnails/dance.jpg",
     pdfUrl: "/pdfs/special-needs.pdf",

@@ -34,7 +34,7 @@ export const ExperienceSection: React.FC = () => {
       id: 'freelance',
       period: 'AUG – SEPT 2026',
       role: 'Freelance / Website Project',
-      organization: 'Crystallite AAC Block Pvt. Ltd.',
+      organization: 'Crystalite AAC Block Pvt. Ltd.',
       description: 'End-to-end website design, development and deployment',
       icon: 'laptop',
     },
@@ -57,7 +57,7 @@ export const ExperienceSection: React.FC = () => {
       <div className="mb-12 sm:mb-16">
         <div className="inline-flex items-center gap-2 text-xs font-sans font-bold uppercase tracking-widest text-[#8E8D88] mb-3">
           <Compass className="w-3.5 h-3.5 text-[#F4D000]" />
-          <span>EXPERIENCE</span>
+          <span>Experiences</span>
         </div>
 
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
@@ -127,7 +127,7 @@ export const ExperienceSection: React.FC = () => {
 
                 {/* Organization in Signature #F4D000 Yellow Accent */}
                 {item.organization && (
-                  item.organization.includes('Crystallite') ? (
+                  item.organization.includes('Crystalite') ? (
                     <a
                       href="https://crystaliteaac.com"
                       target="_blank"

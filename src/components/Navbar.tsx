@@ -81,6 +81,18 @@ export const Navbar: React.FC<NavbarProps> = ({
           </button>
 
           <button
+            onClick={() => handleNavClick('experience')}
+            className={`text-sm font-semibold tracking-normal transition-colors hover:text-[#111111] dark:hover:text-[#F5F4EF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F4D000] py-1 relative ${
+              currentView === 'home' && activeSection === 'experience'
+                ? 'text-[#111111] dark:text-[#F5F4EF] after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-[#F4D000]'
+                : 'text-[#605E59] dark:text-[#8E8D88]'
+            }`}
+            id="nav-experience-btn"
+          >
+            Experiences
+          </button>
+
+          <button
             onClick={() => handleNavClick('playground')}
             className={`text-sm font-semibold tracking-normal transition-colors hover:text-[#111111] dark:hover:text-[#F5F4EF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F4D000] py-1 relative ${
               currentView === 'home' && activeSection === 'playground'
@@ -180,6 +192,14 @@ export const Navbar: React.FC<NavbarProps> = ({
               id="mobile-nav-about"
             >
               About
+            </button>
+
+            <button
+              onClick={() => handleNavClick('experience')}
+              className="py-2.5 text-xl font-bold text-left text-[#111111] dark:text-[#F5F4EF] hover:text-[#F4D000] transition-colors"
+              id="mobile-nav-experience"
+            >
+              Experiences
             </button>
 
             <button

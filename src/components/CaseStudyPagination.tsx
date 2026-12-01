@@ -15,6 +15,11 @@ export const CaseStudyPagination: React.FC<CaseStudyPaginationProps> = ({
 }) => {
   const getProjectHoverStyles = (slug: string) => {
     switch (slug) {
+      case 'crystalite-aac':
+        return {
+          card: 'hover:border-[#047857]/40 dark:hover:border-[#34D399]/40 hover:shadow-[0_16px_36px_-6px_rgba(4,120,87,0.12)]',
+          text: 'group-hover:text-[#047857] dark:group-hover:text-[#34D399]',
+        };
       case 'karagir':
         return {
           card: 'hover:border-[#5C1D24]/40 dark:hover:border-[#F4D000]/40 hover:shadow-[0_16px_36px_-6px_rgba(92,29,36,0.12)]',
